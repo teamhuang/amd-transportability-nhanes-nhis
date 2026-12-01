@@ -1,3 +1,7 @@
+> **Current manuscript:** See [`submission_snapshot_2026_12/README.md`](submission_snapshot_2026_12/README.md) for the current manuscript, corrected weighted AUROC implementation, and reproduction limitations. The description below refers to an earlier manuscript version.
+
+> **Current manuscript:** See [`submission_snapshot_2026_12/README.md`](submission_snapshot_2026_12/README.md) for the current manuscript, corrected weighted AUROC implementation, and reproduction limitations. The description below refers to an earlier manuscript version.
+
 # Reproducibility code and outputs — cross-survey transportability of a self-reported AMD model
 
 This repository accompanies the manuscript:

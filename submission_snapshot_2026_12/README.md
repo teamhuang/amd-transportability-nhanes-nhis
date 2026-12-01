@@ -1,0 +1,11 @@
+# Current manuscript: code snapshot (December 2026)
+
+This folder accompanies “Transportability and construct validity of a prediction model for survey-reported macular degeneration across US national surveys”. It provides the currently available analysis scripts and aggregate verification output for the NHANES, NHIS, and KNHANES analyses. The older repository root describes an earlier manuscript and should not be used to identify the current display items.
+
+The original code uses workspace-specific Windows paths. Input data are not included in this folder. Obtain public-use NHANES and NHIS files from CDC and KNHANES data from KDCA under its registration and usage terms. The scripts must be adapted to local paths and run in the documented Python/R environment. This is not a one-command workflow; a full clean-environment reproduction of every table and figure has not yet been verified. No claim of complete independent replication is made here.
+
+## AUROC correction
+
+The weighted AUROC routines in `sr_nested_full_metrics.py`, `sr_single_predictor_increment.py`, `sr_svy_design.R`, and `make_figures_v2.py` were corrected to award half credit to all tied case-control pairs. The original versions did not group ties. `results/weighted_auc_tie_audit.json` and `results/design_auc_tie_audit.json` contain independently recalculated values, including paired 1,000-individual-bootstrap results and the survey-stratified delete-one-PSU jackknife. Full-model versus age-only weighted AUROC difference is 0.00478 (individual-bootstrap 95% CI 0.00138 to 0.00839). The full-model weighted AUROC is 0.787447 (jackknife 95% CI 0.771057 to 0.803837). Existing files prefixed `legacy_` contain older pre-correction values and are archived solely for traceability.
+
+Scripts `deep_review_weighted_auc.py` and `deep_review_design_auc.py` recompute these quantities from the two harmonized analytic datasets and use local workspace paths that must be changed. `risk_calculator.py` uses rounded coefficients for illustration; use `results/model_equation.json` for full-precision values. The 2026 manuscript figure labels and table numbers supersede the older names present in some script comments. The other analysis components have not been independently rerun as a complete pipeline. No explicit license has been selected for this snapshot.

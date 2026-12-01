@@ -1,0 +1,284 @@
+{
+  "seed": 20261028,
+  "nboot": 1000,
+  "models": {
+    "age_only": {
+      "derivation_auroc": 0.7831217542320024,
+      "external_unweighted_auroc": 0.7700661071344138,
+      "external_weighted_auroc": 0.7827450297713638,
+      "external_unweighted_calibration": [
+        0.9399984665998431,
+        0.884830043151945,
+        0.9951668900477412,
+        -0.16716700201106843,
+        -0.22200304072876934,
+        -0.11233096329336753
+      ]
+    },
+    "smoking": {
+      "predictors_added_to_age": [
+        "smoke_former",
+        "smoke_current"
+      ],
+      "coefficients": {
+        "const": -9.347762649290392,
+        "age": 0.09120141749349625,
+        "smoke_former": 0.14579867733009075,
+        "smoke_current": -0.005799641668121941
+      },
+      "derivation_auroc": 0.7841968820452815,
+      "external_unweighted_auroc": 0.770463060869206,
+      "external_weighted_auroc": 0.7833772212059932,
+      "external_unweighted_calibration": [
+        0.9408746364552418,
+        0.8856261090067765,
+        0.9961231639037071,
+        -0.16146799597811154,
+        -0.2163019274180391,
+        -0.10663406453818397
+      ]
+    },
+    "obesity": {
+      "predictors_added_to_age": [
+        "obesity"
+      ],
+      "coefficients": {
+        "const": -9.564283396989188,
+        "age": 0.09393364107604374,
+        "obesity": 0.23715111395419775
+      },
+      "derivation_auroc": 0.7840783573997205,
+      "external_unweighted_auroc": 0.7716371234685143,
+      "external_weighted_auroc": 0.7843174944166109,
+      "external_unweighted_calibration": [
+        0.9378906004563907,
+        0.8828922673578342,
+        0.9928889335549472,
+        -0.1583180320275569,
+        -0.21317076175730912,
+        -0.10346530229780468
+      ]
+    },
+    "hypertension": {
+      "predictors_added_to_age": [
+        "hypertension"
+      ],
+      "coefficients": {
+        "const": -9.343585202717467,
+        "age": 0.09184244794581939,
+        "hypertension": 0.02824690374797143
+      },
+      "derivation_auroc": 0.7831864804568831,
+      "external_unweighted_auroc": 0.7709445181374076,
+      "external_weighted_auroc": 0.7836401623902901,
+      "external_unweighted_calibration": [
+        0.9410245047828995,
+        0.8858340983437727,
+        0.9962149112220262,
+        -0.1742108018521356,
+        -0.22904767021189357,
+        -0.11937393349237765
+      ]
+    },
+    "diabetes": {
+      "predictors_added_to_age": [
+        "diabetes"
+      ],
+      "coefficients": {
+        "const": -9.370945533133627,
+        "age": 0.09194594452632657,
+        "diabetes": 0.1490451369613991
+      },
+      "derivation_auroc": 0.7837202616620685,
+      "external_unweighted_auroc": 0.771483547230434,
+      "external_weighted_auroc": 0.7843706586010976,
+      "external_unweighted_calibration": [
+        0.9416482552775909,
+        0.88644610331999,
+        0.9968504072351918,
+        -0.1651582301507153,
+        -0.2199975935485934,
+        -0.11031886675283717
+      ]
+    },
+    "high_cholesterol": {
+      "predictors_added_to_age": [
+        "dyslipidemia"
+      ],
+      "coefficients": {
+        "const": -9.602250835524615,
+        "age": 0.09355108626476474,
+        "dyslipidemia": 0.3327646100977236
+      },
+      "derivation_auroc": 0.7858263857716626,
+      "external_unweighted_auroc": 0.7717297373376276,
+      "external_weighted_auroc": 0.7848320604195272,
+      "external_unweighted_calibration": [
+        0.9026581019818753,
+        0.8494833931429471,
+        0.9558328108208036,
+        -0.20278389246534753,
+        -0.2577263327637161,
+        -0.147841452166979
+      ]
+    }
+  },
+  "paired_increment_vs_age_only": {
+    "smoking": {
+      "auroc": {
+        "point": 0.00039695373479220475,
+        "ci95": [
+          -0.0003850402788525331,
+          0.0012324051486933606
+        ]
+      },
+      "brier": {
+        "point": -1.7349302576061265e-05,
+        "ci95": [
+          -4.128159601654493e-05,
+          7.62863090377104e-06
+        ]
+      },
+      "auroc_w": {
+        "point": 0.0006321914346293367,
+        "ci95": [
+          -0.00029657666530484567,
+          0.001636582068434804
+        ]
+      },
+      "brier_w": {
+        "point": -2.023258095936939e-05,
+        "ci95": [
+          -4.145018372096014e-05,
+          9.75126661542377e-07
+        ]
+      }
+    },
+    "obesity": {
+      "auroc": {
+        "point": 0.0015710163341005057,
+        "ci95": [
+          0.0004365662868808851,
+          0.0028772717838488533
+        ]
+      },
+      "brier": {
+        "point": -2.511003350660901e-05,
+        "ci95": [
+          -5.925154264395972e-05,
+          5.718707684885038e-06
+        ]
+      },
+      "auroc_w": {
+        "point": 0.0015724646452470736,
+        "ci95": [
+          1.2582155511314823e-05,
+          0.0030747540515156397
+        ]
+      },
+      "brier_w": {
+        "point": -2.64141647044365e-05,
+        "ci95": [
+          -5.609705387159087e-05,
+          3.0894126190035907e-06
+        ]
+      }
+    },
+    "hypertension": {
+      "auroc": {
+        "point": 0.0008784110029937953,
+        "ci95": [
+          0.0005329008266869301,
+          0.0012388409870084216
+        ]
+      },
+      "brier": {
+        "point": 1.153959640572133e-06,
+        "ci95": [
+          -3.7679332843728804e-06,
+          6.187177481019495e-06
+        ]
+      },
+      "auroc_w": {
+        "point": 0.0008951326189262643,
+        "ci95": [
+          0.00046943767311255214,
+          0.0013090200238180497
+        ]
+      },
+      "brier_w": {
+        "point": -1.4564188870122563e-06,
+        "ci95": [
+          -6.02735574002566e-06,
+          3.3136457353363097e-06
+        ]
+      }
+    },
+    "diabetes": {
+      "auroc": {
+        "point": 0.0014174400960201838,
+        "ci95": [
+          0.000754778578891463,
+          0.0020758313131402696
+        ]
+      },
+      "brier": {
+        "point": 5.038928856913871e-06,
+        "ci95": [
+          -1.3936896517490782e-05,
+          2.318192299009102e-05
+        ]
+      },
+      "auroc_w": {
+        "point": 0.0016256288297337163,
+        "ci95": [
+          0.0007863352562824805,
+          0.0024112399822531047
+        ]
+      },
+      "brier_w": {
+        "point": 2.245366437836349e-06,
+        "ci95": [
+          -1.5862688802859363e-05,
+          2.0335397963440902e-05
+        ]
+      }
+    },
+    "high_cholesterol": {
+      "auroc": {
+        "point": 0.0016636302032138062,
+        "ci95": [
+          -9.403542263216324e-05,
+          0.0034022100217174244
+        ]
+      },
+      "brier": {
+        "point": 9.662029792475296e-05,
+        "ci95": [
+          3.6849721012155795e-05,
+          0.00015492019402214632
+        ]
+      },
+      "auroc_w": {
+        "point": 0.0020870306481634016,
+        "ci95": [
+          -1.0875873216198426e-05,
+          0.004272418467037458
+        ]
+      },
+      "brier_w": {
+        "point": 7.816649448832286e-05,
+        "ci95": [
+          2.6921542884573296e-05,
+          0.00012709390469285231
+        ]
+      }
+    }
+  },
+  "notes": [
+    "Exploratory one-predictor-at-a-time models, each derived in the same NHANES complete cases and applied unchanged to NHIS.",
+    "Smoking enters jointly as former/current indicators. Positive delta Brier means worse prediction error than age alone.",
+    "Unweighted and weighted comparisons use identical resamples. Weighted intervals are bootstrap uncertainty for the weighted estimand, not complex-survey design intervals.",
+    "These analyses describe external predictive contribution and are not independent validation cohorts or multiplicity-adjusted significance tests."
+  ]
+}

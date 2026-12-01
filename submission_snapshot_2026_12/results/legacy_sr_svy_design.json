@@ -1,0 +1,73 @@
+{
+  "gate_unweighted": {
+    "auroc": 0.7736616,
+    "slope": 0.87234662,
+    "citl": -0.21314992
+  },
+  "design": {
+    "n": 38683,
+    "events": 1392,
+    "variance_strata": 104,
+    "psu_per_stratum_min": 4,
+    "psu_per_stratum_median": 11,
+    "psu_per_stratum_max": 23,
+    "n_psu_total": 1185,
+    "weight": "WTFA_SA/2 (pooled 2016+2017 per NCHS guidance)",
+    "estimator": "svydesign(nest=TRUE) linearised; JKn delete-one-PSU jackknife for AUROC/Brier"
+  },
+  "weighted_pooled": {
+    "prevalence": 0.0287818,
+    "prevalence_se": [
+      [0.00099497]
+    ],
+    "slope": 0.90347979,
+    "slope_se": 0.03399587,
+    "citl": -0.23746551,
+    "citl_se": 0.03642509,
+    "brier": 0.02683013,
+    "brier_se": [
+      [0.00085673]
+    ],
+    "mean_pred": 0.03572809,
+    "auroc_point": 0.78745657,
+    "auroc_jk_SE": 0.00835144,
+    "auroc_jk95": [0.7710697, 0.80384345],
+    "brier_jk": 0.02683013,
+    "brier_jk_SE": 0.000857
+  },
+  "by_year": [
+    {
+      "year": 2016,
+      "n": 21364,
+      "events": 722,
+      "weighted_prev": 0.02679724,
+      "weighted_prev_se": [
+        [0.00134482]
+      ],
+      "weighted_slope": 0.92786726,
+      "weighted_slope_se": 0.0455305,
+      "weighted_citl": -0.3043748,
+      "weighted_citl_se": 0.05281672
+    },
+    {
+      "year": 2017,
+      "n": 17319,
+      "events": 670,
+      "weighted_prev": 0.03074748,
+      "weighted_prev_se": [
+        [0.00146507]
+      ],
+      "weighted_slope": 0.88193222,
+      "weighted_slope_se": 0.04956611,
+      "weighted_citl": -0.175888,
+      "weighted_citl_se": 0.05027155
+    }
+  ],
+  "comparison_published": {
+    "prev_published": 0.0288,
+    "slope_published": 0.903,
+    "citl_published": -0.237,
+    "auroc_published": 0.787,
+    "brier_published": 0.0268
+  }
+}
